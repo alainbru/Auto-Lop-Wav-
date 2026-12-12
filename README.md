@@ -116,13 +116,10 @@ python auto.py
 
 Se abre un selector de archivos y los resultados se muestran en la consola.
 
-## Integracion
+## Integracion en otros programas
 
-Tambien puedes usar AUTOLUP como parte de otro flujo de trabajo:
-
-- Ejecutar `buscar_loop.exe` desde Python, C#, Node.js o scripts de linea de comandos.
-- Leer los valores mostrados en la salida estandar.
-- Reutilizar `detectar_periodo_fundamental`, `encontrar_cruces_por_cero` y `buscar_loop_teclado` en otro proyecto C++17.
+- **Uso directo en C++:** Puedes reutilizar las funciones `detectar_periodo_fundamental`, `encontrar_cruces_por_cero` y `buscar_loop_teclado` dentro de tu propio proyecto.
+- **Llamada desde otros lenguajes o scripts:** Puedes ejecutar `buscar_loop.exe` pasando las rutas de los archivos `.wav` como argumentos y leer la salida estandar desde Python, C#, Node.js u otra herramienta.
 
 ## Distribucion
 
